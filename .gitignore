@@ -1,0 +1,16 @@
+
+# Dependencies
+node_modules/
+
+# Environment & secrets
+. env
+credentials.json
+token.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
