@@ -3,7 +3,7 @@
 node_modules/
 
 # Environment & secrets
-. env
+.env
 credentials.json
 token.json
 
